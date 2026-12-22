@@ -1,0 +1,13 @@
+.git
+.gitignore
+bin
+obj
+**/bin
+**/obj
+**/._*
+**/.DS_Store
+.vs
+.vscode
+.env
+.env.*
+node_modules
